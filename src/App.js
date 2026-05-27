@@ -203,8 +203,8 @@ export default function App() {
               { icon: Code, title: "Python & Panda3D", desc: "Développé avec des technologies modernes et performantes" },
               { icon: Zap, title: "30 FPS Minimum", desc: "Performance optimisée pour une expérience fluide" },
               { icon: Shield, title: "Système de Progression", desc: "Débloquez des compétences et progressez entre les runs" },
-              { icon: Crown, title: "Donjons Variés", desc: "Explorez différentes zones avec leurs propres défis" },
-              { icon: Sword, title: "Compétences Uniques", desc: "Maîtrisez des sorts et capacités spéciales" }
+              { icon: Crown, title: "Donjon Modulable", desc: "Modifiez la structure du donjon en temps réel pour le rendre unique" },
+              { icon: Sword, title: "Une barre de Mana", desc: "Managez votre mana pour l'utiliser au bon moment" }
             ].map((feature, i) => (
               <div key={i} className="bg-gray-900 p-6 rounded-lg border border-blue-500/20 hover:border-blue-500 transition hover:scale-105 transform">
                 <feature.icon className="w-10 h-10 text-blue-400 mb-3" />
@@ -222,13 +222,12 @@ export default function App() {
             L'Équipe
           </h2>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-2 gap-8 max-w-2xl mx-auto">
             {[
               { name: "Gaëtan Cozien", role: "Chef de projet / Programmation" },
               { name: "Achille Girauldon", role: "Programmation" },
               { name: "Noé Vauges", role: "Direction artistique" },
-              { name: "Paul Chalmandrier", role: "UI et menus" },
-              { name: "Oscar Plisson", role: "Système de compétences" }
+              { name: "Paul Chalmandrier", role: "UI et menus" }
             ].map((member, i) => (
               <div key={i} className="bg-gradient-to-br from-blue-900/30 to-gray-800 p-6 rounded-xl border border-blue-500/30 hover:border-blue-500 transition text-center">
                 <div className="w-20 h-20 bg-gradient-to-br from-blue-600 to-blue-200 rounded-full mx-auto mb-4 flex items-center justify-center text-2xl font-bold">
@@ -245,6 +244,39 @@ export default function App() {
               Projet CDSF - 8 mois de développement - Version 3.0
             </p>
           </div>
+        </div>
+      </section>
+
+      <section id="resources" className="py-20 bg-gray-800/50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-4xl md:text-5xl font-bold text-center mb-12 text-white">
+            Ressources Externes
+          </h2>
+          <div className="max-w-2xl mx-auto bg-gray-900 p-8 rounded-xl border border-blue-500/20 space-y-4">
+            <div>
+              <p className="text-xs text-gray-500 mb-1">Animation du héros :</p>
+              <a href="https://www.mixamo.com/" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:text-blue-300 transition text-sm">https://www.mixamo.com/</a>
+            </div>
+            <div>
+              <p className="text-xs text-gray-500 mb-1">Panda3D :</p>
+              <a href="https://docs.panda3d.org/1.10/python/index" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:text-blue-300 transition text-sm block">https://docs.panda3d.org/1.10/python/index</a>
+              <a href="https://github.com/Moguri/panda3d-simplepbr" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:text-blue-300 transition text-sm block mt-1">https://github.com/Moguri/panda3d-simplepbr</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="download" className="py-24 bg-gray-900">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-5xl md:text-7xl font-bold tracking-widest uppercase mb-12 text-white">
+            Download
+          </h2>
+          <a
+            href="A REMPLIR"
+            className="inline-block px-12 py-5 bg-blue-500 hover:bg-blue-400 text-white text-xl font-bold rounded-lg hover:scale-105 transition transform shadow-lg shadow-blue-500/30"
+          >
+            Télécharger le jeu
+          </a>
         </div>
       </section>
 
